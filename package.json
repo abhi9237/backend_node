@@ -22,6 +22,8 @@
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "mongoose": "^9.9.3"
+    "genkit": "^1.41.0",
+    "mongoose": "^9.9.3",
+    "mongoose-aggregate-paginate-v2": "^1.1.5"
   }
 }
